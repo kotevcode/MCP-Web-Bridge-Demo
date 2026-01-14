@@ -1,0 +1,28 @@
+{
+  "name": "mcp-web-bridge",
+  "version": "1.0.0",
+  "description": "MCP server that bridges Claude Code to web applications via browser extension",
+  "main": "index.js",
+  "bin": {
+    "mcp-web-bridge": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "browser",
+    "extension",
+    "bridge",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
